@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Pepper chicken"><defs><radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#3b424a"/><stop offset="1" stop-color="#171b20"/></radialGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0"/></filter><filter id="blur"><feGaussianBlur stdDeviation="14"/></filter><filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter><filter id="tex"><feTurbulence type="fractalNoise" baseFrequency=".04 .09" numOctaves="3" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 .1  0 0 0 0 .05  0 0 0 0 .02  0 0 0 .55 0" result="t"/><feComposite in="t" in2="SourceAlpha" operator="in"/></filter></defs><rect width="800" height="800" fill="url(#bg)"/><rect width="800" height="800" filter="url(#grain)"/>
+<defs>
+<radialGradient id="ck" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#e8693a"/><stop offset=".5" stop-color="#b8321a"/><stop offset="1" stop-color="#6e1a10"/></radialGradient>
+<radialGradient id="ck2" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#f08a45"/><stop offset=".55" stop-color="#c2441f"/><stop offset="1" stop-color="#7a2012"/></radialGradient>
+<linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e2d4"/><stop offset="1" stop-color="#c6bda9"/></linearGradient>
+<radialGradient id="pep" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#7ac24a"/><stop offset="1" stop-color="#2d6a1e"/></radialGradient>
+</defs>
+<ellipse cx="400" cy="650" rx="310" ry="46" fill="#000" opacity=".6" filter="url(#blur)"/>
+<!-- box -->
+<path d="M90 420 L710 420 L675 650 Q670 665 650 665 L150 665 Q130 665 125 650 Z" fill="url(#box)"/>
+<path d="M90 420 L710 420 L706 445 L94 445 Z" fill="#fff" opacity=".5"/>
+<path d="M140 520 H660" stroke="#8b5a2b" stroke-width="3" stroke-dasharray="2 10" opacity=".5"/>
+<rect x="300" y="540" width="200" height="70" rx="10" fill="#6B0F1A"/><text x="400" y="585" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="800" font-size="30" fill="#FFC300">FEENARS</text><text x="400" y="602" text-anchor="middle" font-family="Arial" font-size="12" fill="#fff8ee" letter-spacing="3">SNACKS &amp; MORE</text>
+<!-- onions + peppers -->
+<g opacity=".95"><path d="M120 420 Q140 360 190 372 Q160 400 170 424Z" fill="#8a2a8a" opacity=".85"/><path d="M590 420 Q620 350 676 368 Q640 400 650 424Z" fill="#8a2a8a" opacity=".85"/>
+<path d="M150 410 Q220 340 290 380 L270 420Z" fill="url(#pep)"/><path d="M520 410 Q590 330 660 390 L640 424Z" fill="url(#pep)"/></g>
+<!-- chicken pieces -->
+<g>
+<path d="M130 400 Q110 320 190 290 Q260 270 300 320 Q330 380 290 425 L150 430Z" fill="url(#ck)"/>
+<path d="M270 400 Q250 300 340 250 Q430 220 470 290 Q500 360 450 425 L300 430Z" fill="url(#ck2)"/>
+<path d="M440 410 Q430 310 520 270 Q620 250 660 320 Q690 390 650 430 L470 432Z" fill="url(#ck)"/>
+<path d="M220 300 Q300 200 400 215 Q470 225 480 290 Q400 250 300 290Z" fill="url(#ck2)"/>
+<path d="M380 270 Q460 170 560 195 Q630 215 630 270 Q550 235 470 270Z" fill="url(#ck)"/>
+<path d="M150 330 Q170 270 240 262 Q200 290 195 330Z" fill="url(#ck2)" opacity=".9"/>
+</g>
+<!-- texture/char spots -->
+<g fill="#3a0d06" opacity=".45"><circle cx="200" cy="350" r="6"/><circle cx="350" cy="330" r="7"/><circle cx="520" cy="340" r="6"/><circle cx="420" cy="240" r="5"/><circle cx="570" cy="250" r="5"/><circle cx="300" cy="260" r="5"/><circle cx="610" cy="380" r="6"/><circle cx="260" cy="395" r="5"/></g>
+<!-- glossy highlights -->
+<g fill="#fff" opacity=".4"><ellipse cx="200" cy="320" rx="38" ry="9" transform="rotate(-20 200 320)"/><ellipse cx="360" cy="285" rx="44" ry="9" transform="rotate(-15 360 285)"/><ellipse cx="540" cy="300" rx="40" ry="9" transform="rotate(-15 540 300)"/><ellipse cx="450" cy="215" rx="40" ry="8" transform="rotate(-12 450 215)"/></g>
+<!-- chillies -->
+<path d="M180 310 Q230 250 300 230 Q330 224 335 240 Q290 262 245 305 Q215 335 180 310Z" fill="#d11a1a" transform="translate(30 60)"/>
+<path d="M500 235 Q540 210 600 225 Q620 232 612 245 Q560 240 530 262 Q505 272 500 235Z" fill="#e02b1b"/>
+<path d="M608 232 Q630 222 640 214" stroke="#2d6a1e" stroke-width="6" stroke-linecap="round" fill="none"/>
+<!-- sesame + spring onion -->
+<g fill="#fff3d6"><ellipse cx="320" cy="300" rx="6" ry="3"/><ellipse cx="410" cy="320" rx="6" ry="3" transform="rotate(30 410 320)"/><ellipse cx="500" cy="300" rx="6" ry="3"/><ellipse cx="250" cy="340" rx="6" ry="3" transform="rotate(-30 250 340)"/><ellipse cx="560" cy="360" rx="6" ry="3" transform="rotate(20 560 360)"/><ellipse cx="380" cy="380" rx="6" ry="3"/></g>
+<g stroke="#8fd05c" stroke-width="7" stroke-linecap="round"><path d="M330 360 l24 -6"/><path d="M470 365 l22 8"/><path d="M250 290 l20 -10"/><path d="M590 330 l24 -4"/></g>
+<!-- steam -->
+<g fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".12" filter="url(#blur3)"><path d="M300 170 Q270 130 305 90 Q335 55 310 20"/><path d="M440 150 Q410 110 445 70 Q475 35 450 5"/><path d="M570 175 Q545 140 575 105"/></g>
+</svg>
